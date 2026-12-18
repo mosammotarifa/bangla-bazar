@@ -30,8 +30,8 @@ const AllCategoryProduct = ({ categorydata }) => {
               <div>
                 <p className="mb-1 text-sm text-gray-500">আজকের দাম</p>
 
-                <p className="text-2xl font-bold text-gray-900">
-                  {Number(categorydata.today).toLocaleString("bn-BD")} টাকা
+                <p className="text-3xl font-bold text-gray-900">
+                  {Number(categorydata.today).toLocaleString("bn-BD")} <span className=" text-xl">টাকা </span>
                 </p>
               </div>
 

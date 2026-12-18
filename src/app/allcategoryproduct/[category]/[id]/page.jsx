@@ -141,7 +141,7 @@ const ProductDetailsPage = async ({ params }) => {
               <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
                 <p className="text-sm text-gray-800">সর্বনিম্ন দাম</p>
                 <h3 className="mt-2 text-3xl font-bold text-green-600">
-                  {lowestPrice.toLocaleString("bn-BD")}{" "}
+                  {lowestPrice.toLocaleString("bn-BD")}
                   <span className=" text-xl">টাকা </span>
                 </h3>
                 <p className="mt-2 text-sm text-gray-800">
@@ -153,7 +153,8 @@ const ProductDetailsPage = async ({ params }) => {
               <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
                 <p className="text-sm text-gray-500">সর্বোচ্চ দাম</p>
                 <h3 className="mt-2 text-3xl font-bold text-red-500">
-                  {hightestPrice.toLocaleString("bn-BD")}টাকা
+                  {hightestPrice.toLocaleString("bn-BD")}
+                  <span className=" text-xl">টাকা </span>
                 </h3>
                 <p className="mt-2 text-sm text-gray-500">
                   সময়ভিত্তিক সর্বোচ্চ দাম
@@ -167,7 +168,7 @@ const ProductDetailsPage = async ({ params }) => {
                   {averageProce.toLocaleString("bn-BD", {
                     maximumFractionDigits: 2,
                   })}
-                  টাকা
+                  <span className=" text-xl">টাকা </span>
                 </h3>
                 <p className="mt-2 text-sm text-gray-500">
                   {" "}
@@ -238,8 +239,6 @@ const ProductDetailsPage = async ({ params }) => {
                 </tbody>
               </table>
             </div>
-
-          
           </section>
         </div>
       </div>
